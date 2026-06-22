@@ -1,0 +1,16 @@
+{
+  "parent": "oneitem:root",
+  "display": {
+    "icon": { "id": "minecraft:cherry_sapling" },
+    "title": "Nature is Healing",
+    "description": "Cut down a foe and leave a cherry tree blooming in its place.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [ [ "unlock" ] ]
+}

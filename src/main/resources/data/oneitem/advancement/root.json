@@ -1,0 +1,16 @@
+{
+  "display": {
+    "icon": { "id": "oneitem:one_sword" },
+    "title": "One Item",
+    "description": "One sword. Every viewer-suggested tweak you can stack onto it.",
+    "background": "minecraft:gui/advancements/backgrounds/stone",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [ [ "unlock" ] ]
+}

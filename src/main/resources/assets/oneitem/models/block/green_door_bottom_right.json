@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_right",
+  "textures": {
+    "bottom": "oneitem:block/green_door_bottom",
+    "top": "oneitem:block/green_door_top"
+  }
+}

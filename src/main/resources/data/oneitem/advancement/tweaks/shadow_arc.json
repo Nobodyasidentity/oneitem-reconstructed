@@ -1,0 +1,16 @@
+{
+  "parent": "oneitem:root",
+  "display": {
+    "icon": { "id": "minecraft:wither_skeleton_skull" },
+    "title": "The Dark Side",
+    "description": "Launch a bolt of pure darkness at your enemies.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [ [ "unlock" ] ]
+}

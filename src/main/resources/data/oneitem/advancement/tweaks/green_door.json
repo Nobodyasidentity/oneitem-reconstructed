@@ -1,0 +1,16 @@
+{
+  "parent": "oneitem:root",
+  "display": {
+    "icon": { "id": "oneitem:green_door" },
+    "title": "Knock Knock! Who's There?",
+    "description": "Slam a mysterious green door shut on a fallen enemy.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [ [ "unlock" ] ]
+}

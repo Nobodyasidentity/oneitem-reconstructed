@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "oneitem:block/suggestion_infuser_front",
+    "down":  "oneitem:block/suggestion_infuser_bottom",
+    "up":    "oneitem:block/suggestion_infuser_top",
+    "north": "oneitem:block/suggestion_infuser_front",
+    "south": "oneitem:block/suggestion_infuser_side",
+    "east":  "oneitem:block/suggestion_infuser_side",
+    "west":  "oneitem:block/suggestion_infuser_side"
+  }
+}

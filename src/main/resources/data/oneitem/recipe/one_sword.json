@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "a",
+    "a",
+    "s"
+  ],
+  "key": {
+    "a": "minecraft:amethyst_shard",
+    "s": "minecraft:stick"
+  },
+  "result": {
+    "id": "oneitem:one_sword",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "parent": "oneitem:root",
+  "display": {
+    "icon": { "id": "minecraft:milk_bucket" },
+    "title": "Rounding Error",
+    "description": "Spawn 37.185 cows. The 0.185 is non-negotiable.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [ [ "unlock" ] ]
+}

@@ -1,0 +1,16 @@
+{
+  "parent": "oneitem:root",
+  "display": {
+    "icon": { "id": "minecraft:mooshroom_spawn_egg" },
+    "title": "Moosh Pit",
+    "description": "Turn a single mob into a stampede of baby mooshrooms.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "unlock": { "trigger": "minecraft:impossible" }
+  },
+  "requirements": [ [ "unlock" ] ]
+}

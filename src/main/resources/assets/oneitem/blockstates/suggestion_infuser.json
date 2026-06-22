@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "oneitem:block/suggestion_infuser" },
+    "facing=east":  { "model": "oneitem:block/suggestion_infuser", "y": 90 },
+    "facing=south": { "model": "oneitem:block/suggestion_infuser", "y": 180 },
+    "facing=west":  { "model": "oneitem:block/suggestion_infuser", "y": 270 }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "AA",
+    "PP",
+    "PP"
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "P": "#minecraft:planks"
+  },
+  "result": {
+    "id": "oneitem:suggestion_infuser",
+    "count": 1
+  }
+}

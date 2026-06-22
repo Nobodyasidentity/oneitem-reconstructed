@@ -1,0 +1,8 @@
+{
+  "pack": {
+    "pack_format": 101,
+    "min_format": [101, 0],
+    "max_format": 101,
+    "description": "One Item resources"
+  }
+}
