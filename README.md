@@ -1,8 +1,8 @@
 # One Item (Reconstructed Source)
 
-This repository contains a reconstructed source version of the Minecraft Fabric mod **One Item** by Knarfy.
+This is a reconstructed source version of the Minecraft Fabric mod <a href="https://modrinth.com/mod/one-item-knarfy" target="_blank">**One Item**</a> by Knarfy.
 
-The original mod was released under the MIT License as a compiled JAR without accompanying source code. This repository was created by decompiling the released binary, reconstructing the Gradle/Fabric project structure, and resolving decompilation artifacts until the project successfully compiled and ran again.
+> The original mod was released under the MIT License as a compiled JAR without accompanying source code. This repository was created by decompiling the released binary, reconstructing the Gradle/Fabric project structure, and resolving decompilation artifacts until the project successfully compiled and ran again.
 
 ## Important
 
@@ -20,9 +20,7 @@ The goal of this repository is to provide a readable, buildable source tree for 
 
 ## Original Mod
 
-The original mod was created by Knarfy for the video:
-
-https://youtu.be/PVkdU0QHK58
+The original mod was created by Knarfy for **"[I Added All your Ideas to One Sword](https://www.youtube.com/watch?v=PVkdU0QHK58)"**:
 
 The released mod JAR identified itself as:
 
@@ -34,9 +32,9 @@ The released mod JAR identified itself as:
 
 The original mod was released under the MIT License.
 
-Copyright (c) Knarfy
+Copyright © 2026 [Knarfy](https://www.youtube.com/@Knarfy)
 
-This reconstructed source repository is distributed under the same MIT License. All rights and permissions remain subject to the terms of that license.
+This reconstructed source repository is distributed under the same [MIT License](https://github.com/Nobodyasidentity/oneitem-reconstructed/blob/main/LICENSE). All rights and permissions remain subject to the terms of that license.
 
 ## Reconstruction Notes
 
